@@ -1,0 +1,10 @@
+*.jks
+*.keystore
+*.p12
+*.pass
+*.pem
+*.idsig
+.env
+__pycache__/
+*.class
+.DS_Store
